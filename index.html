@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepadharshini Balamurugan — AI & Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-aura"></div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="nav-wrap">
+    <nav class="navbar">
+      <a href="#home" class="logo">Deepadharshini Balamurugan</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#bento">About</a>
+        <a href="#projects">Work</a>
+        <a href="#experience">Credentials</a>
+        <a href="#contact" class="nav-cta">Let's Talk</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="status-pill reveal">
+        <span class="pulse-dot"></span>
+        <span>Open to AI &amp; Software Roles</span>
+      </div>
+      <h1 class="hero-title reveal">
+        Building <span class="accent-gradient">intelligent apps</span> &amp; crisp web interfaces.
+      </h1>
+      <p class="hero-sub reveal">
+        I'm <strong>Deepadharshini Balamurugan</strong>, a CSE (AI &amp; ML) builder crafting thoughtful
+        systems, agentic workflows, and full-stack products with care and precision.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">Explore Selected Work <span>↗</span></a>
+        <button type="button" id="openResumeBtn" class="btn btn-glass">View Resume</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Smooth Tech Stack Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Python</span><span>•</span><span>FastAPI</span><span>•</span><span>React.js</span><span>•</span>
+      <span>Google Gemini API</span><span>•</span><span>Streamlit</span><span>•</span><span>TensorFlow</span><span>•</span>
+      <span>JavaScript</span><span>•</span><span>Java</span><span>•</span><span>MySQL</span><span>•</span>
+      <span>MongoDB</span><span>•</span><span>Git &amp; GitHub</span><span>•</span><span>Postman</span><span>•</span>
+      <!-- Duplicate for seamless loop -->
+      <span>Python</span><span>•</span><span>FastAPI</span><span>•</span><span>React.js</span><span>•</span>
+      <span>Google Gemini API</span><span>•</span><span>Streamlit</span><span>•</span><span>TensorFlow</span><span>•</span>
+      <span>JavaScript</span><span>•</span><span>Java</span><span>•</span><span>MySQL</span><span>•</span>
+      <span>MongoDB</span><span>•</span><span>Git &amp; GitHub</span><span>•</span><span>Postman</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- Bento Grid About Section -->
+  <section id="bento" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="mono-label">Profile</span>
+        <h2>Snapshot</h2>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card bento-large spotlight reveal">
+          <span class="mono-tag">About Me</span>
+          <h3>Engineering with AI at the core.</h3>
+          <p>
+            Third-year <strong>B.E. CSE (AI &amp; ML)</strong> student at
+            <strong>V.S.B. College of Engineering Technical Campus</strong>. I focus on building
+            end-to-end systems—from automated repository patching orchestrators and AI-driven CRMs
+            to sandboxed agent architectures.
+          </p>
+          <div class="mini-links">
+            <a href="https://github.com/deepadharshinibalamurugan" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/deepadharshini-balamurugan-2a74b2348" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <div class="bento-card bento-stat spotlight reveal">
+          <span class="mono-tag">Academics</span>
+          <div class="big-num accent-gradient">8.05</div>
+          <p>Cumulative CGPA</p>
+        </div>
+
+        <div class="bento-card bento-stat spotlight reveal">
+          <span class="mono-tag">Cloud</span>
+          <div class="big-num">AWS</div>
+          <p>Certified Cloud Foundations</p>
+        </div>
+
+        <div class="bento-card bento-wide spotlight reveal">
+          <span class="mono-tag">Core Stack</span>
+          <div class="chip-grid">
+            <span>Python</span><span>Java</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+            <span>React.js</span><span>FastAPI</span><span>Streamlit</span><span>Node.js</span>
+            <span>Bootstrap</span><span>TensorFlow</span><span>NumPy</span><span>Pandas</span>
+            <span>PyMuPDF</span><span>Gemini API</span><span>MySQL</span><span>MongoDB</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="mono-label">Selected Work</span>
+        <h2>Featured &amp; In-Progress Builds</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card spotlight reveal">
+          <div class="proj-top">
+            <span class="mono-tag">AI / ML CRM</span>
+            <a href="https://github.com/deepadharshinibalamurugan/Agentai032_crm" target="_blank" rel="noopener" class="arrow-link">↗</a>
+          </div>
+          <h3>AgentAI-032</h3>
+          <p>AI-powered CRM built with Streamlit, XGBoost, SHAP explainability, SQLite, and Gemini API (with mock fallback), featuring RBAC, lead scoring, churn risk analytics, and automated sales.</p>
+          <div class="proj-stack"><span>Python</span><span>XGBoost</span><span>SHAP</span><span>Streamlit</span><span>Gemini API</span></div>
+        </article>
+
+        <article class="project-card spotlight reveal">
+          <div class="proj-top">
+            <span class="mono-tag">Autonomous Agents</span>
+            <a href="https://github.com/deepadharshinibalamurugan/PatchPilot" target="_blank" rel="noopener" class="arrow-link">↗</a>
+          </div>
+          <h3>PatchPilot</h3>
+          <p>Autonomous bug-surgical engine for Python repositories using AST isolation, pytest, and sandboxed verification.</p>
+          <div class="proj-stack"><span>Python</span><span>AST</span><span>Pytest</span><span>FastAPI</span></div>
+        </article>
+
+        <article class="project-card spotlight reveal">
+          <div class="proj-top">
+            <span class="mono-tag">AI / NLP</span>
+            <a href="https://github.com/deepadharshinibalamurugan/AI-Powered-Proactive-Career-Navigator-Intelligent-Resume-Parsing-System" target="_blank" rel="noopener" class="arrow-link">↗</a>
+          </div>
+          <h3>AI-Powered Proactive Career Navigator</h3>
+          <p>Intelligent resume parsing and proactive career guidance system built in Python.</p>
+          <div class="proj-stack"><span>Python</span><span>NLP</span><span>Resume Parser</span></div>
+        </article>
+
+        <article class="project-card spotlight reveal">
+          <div class="proj-top">
+            <span class="mono-tag">AI Assistant</span>
+            <a href="https://github.com/deepadharshinibalamurugan/my-doraemon-ai" target="_blank" rel="noopener" class="arrow-link">↗</a>
+          </div>
+          <h3>my-doraemon-ai</h3>
+          <p>Conversational AI companion project built in Python with custom persona workflows.</p>
+          <div class="proj-stack"><span>Python</span><span>AI Agents</span></div>
+        </article>
+
+        <article class="project-card spotlight reveal">
+          <div class="proj-top">
+            <span class="mono-tag">Algorithms / Audio</span>
+            <a href="https://github.com/deepadharshinibalamurugan/TrueShuffle-App" target="_blank" rel="noopener" class="arrow-link">↗</a>
+          </div>
+          <h3>TrueShuffle-App</h3>
+          <p>Local web music player implementing unbiased shuffle logic in JavaScript.</p>
+          <div class="proj-stack"><span>JavaScript</span><span>Audio UI</span></div>
+        </article>
+
+        <article class="project-card spotlight reveal">
+          <div class="proj-top">
+            <span class="mono-tag">Systems / Java</span>
+            <a href="https://github.com/deepadharshinibalamurugan/forage-midas" target="_blank" rel="noopener" class="arrow-link">↗</a>
+          </div>
+          <h3>forage-midas</h3>
+          <p>Backend engineering project built for the JPMC Advanced Software Engineering program.</p>
+          <div class="proj-stack"><span>Java</span><span>Backend</span></div>
+        </article>
+
+        <article class="project-card project-wip spotlight reveal">
+          <div class="proj-top">
+            <span class="status-wip">● Under Processing</span>
+            <span class="mono-tag">Sandbox Security</span>
+          </div>
+          <h3>Iron Box</h3>
+          <p>Autonomous AI agent containment and infrastructure isolation architecture — currently under active development and boundary testing.</p>
+          <div class="proj-stack"><span>Agent Safety</span><span>Isolation</span><span>Python</span></div>
+        </article>
+
+        <article class="project-card project-wip spotlight reveal">
+          <div class="proj-top">
+            <span class="status-wip">● Under Processing</span>
+            <span class="mono-tag">Runtime Guardrails</span>
+          </div>
+          <h3>Iron Will</h3>
+          <p>FastAPI state-check middleware and canary injection verification loop for autonomous agents — currently under processing.</p>
+          <div class="proj-stack"><span>FastAPI</span><span>Middleware</span><span>Canary Loops</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Credentials Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="mono-label">Recognition</span>
+        <h2>Certifications &amp; Highlights</h2>
+      </div>
+      <div class="cred-list">
+        <div class="cred-item spotlight reveal">
+          <span class="cred-num">01</span>
+          <div>
+            <h3>AWS Cloud Certification</h3>
+            <p>Core cloud architecture, services, and deployment fundamentals.</p>
+          </div>
+        </div>
+        <div class="cred-item spotlight reveal">
+          <span class="cred-num">02</span>
+          <div>
+            <h3>CodeEmy Technologies — Micro-Internship</h3>
+            <p>Full Stack Web Development &amp; ML track · Selected as <strong>Top Performer of the Week</strong>.</p>
+          </div>
+        </div>
+        <div class="cred-item spotlight reveal">
+          <span class="cred-num">03</span>
+          <div>
+            <h3>SmartEd Certification</h3>
+            <p>Industry-focused technical certification in applied software skills.</p>
+          </div>
+        </div>
+        <div class="cred-item spotlight reveal">
+          <span class="cred-num">04</span>
+          <div>
+            <h3>Smart India Hackathon — Team Lead (TourGuard)</h3>
+            <p>Led a 6-member team delivering collaborative full-stack &amp; AI prototypes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="cta-box spotlight reveal">
+        <span class="mono-label">Contact</span>
+        <h2>Let's build something <span class="accent-gradient">meaningful.</span></h2>
+        <p>Always glad to connect with teams, mentors, and builders working on AI and software.</p>
+        <div class="hero-actions">
+          <a href="https://www.linkedin.com/in/deepadharshini-balamurugan-2a74b2348" target="_blank" rel="noopener" class="btn btn-primary">Connect on LinkedIn ↗</a>
+          <a href="https://github.com/deepadharshinibalamurugan" target="_blank" rel="noopener" class="btn btn-glass">View GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Deepadharshini Balamurugan</span>
+      <span class="mono-label">Palani, Tamil Nadu, India</span>
+    </div>
+  </footer>
+
+  <!-- In-Browser Resume Preview Modal -->
+  <div class="resume-modal" id="resumeModal" aria-hidden="true">
+    <div class="resume-backdrop" id="resumeBackdrop"></div>
+    <div class="resume-dialog" role="dialog" aria-modal="true" aria-labelledby="resumeTitle">
+      <div class="resume-header">
+        <h3 id="resumeTitle">Resume — Deepadharshini Balamurugan</h3>
+        <div class="resume-actions">
+          <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-glass btn-sm">Open Tab ↗</a>
+          <a href="resume.pdf" download class="btn btn-primary btn-sm">Download</a>
+          <button type="button" class="close-btn" id="closeResumeBtn" aria-label="Close resume">✕</button>
+        </div>
+      </div>
+      <iframe src="resume.pdf#view=FitH" title="Resume PDF Preview" class="resume-frame"></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

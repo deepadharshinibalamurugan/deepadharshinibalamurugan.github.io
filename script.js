@@ -57,3 +57,19 @@ document.addEventListener('keydown', e => {
     toggleResumeModal(false);
   }
 });
+
+const copyEmailBtn = document.getElementById('copyEmailBtn');
+const emailAddress = 'deepadharshinibalamurugan0@gmail.com';
+
+copyEmailBtn?.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(emailAddress);
+    const prev = copyEmailBtn.textContent;
+    copyEmailBtn.textContent = 'Copied!';
+    setTimeout(() => {
+      copyEmailBtn.textContent = prev;
+    }, 1800);
+  } catch {
+    window.location.href = `mailto:${emailAddress}`;
+  }
+});
